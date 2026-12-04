@@ -1,0 +1,48 @@
+
+/* Grundeinstellungen */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f4f9;
+    color: #1e293b;
+}
+
+/* Kopfbereich */
+
+header {
+    background-color: #1e293b;
+    color: white;
+    padding: 35px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+/* Hauptbereich */
+
+main {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000015;
+}
+
+main h2 {
+    margin-bottom: 15px;
+    color: #2563eb;
+}
+
+main p {
+    line-height: 1.6;
+}
