@@ -5,7 +5,7 @@ const registerForm = document.getElementById("registerForm");
 if (registerForm) {
     registerForm.addEventListener("submit", async function(event) {
         event.preventDefault();
-
+        console.log("Registrierungsformular abgeschickt!");
         const name = document.getElementById("name").value;
         const email = document.getElementById("email").value;
         const password = document.getElementById("password").value;
