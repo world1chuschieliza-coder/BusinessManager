@@ -75,9 +75,13 @@ footer {
 }
 
 
-.auth-container {
+main.auth-container {
     max-width: 450px;
     margin: 50px auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000015;
 }
 
 .auth-container h2 {
