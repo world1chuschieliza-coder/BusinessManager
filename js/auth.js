@@ -1,7 +1,7 @@
 console.log("auth.js wurde geladen!");
 
 const registerForm = document.getElementById("registerForm");
-
+alert("Registrierungs-Code erreicht!");
 console.log("Formular gefunden:", registerForm);
 if (registerForm) {
     registerForm.addEventListener("submit", async function(event) {
