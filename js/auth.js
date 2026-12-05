@@ -1,4 +1,4 @@
-
+console.log("auth.js wurde geladen!");
 // Registrierung
 const registerForm = document.getElementById("registerForm");
 
