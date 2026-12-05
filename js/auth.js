@@ -7,7 +7,6 @@ document.addEventListener("DOMContentLoaded", function() {
     console.log("Formular gefunden:", registerForm);
 });
 alert("Registrierungs-Code erreicht!");
-console.log("Formular gefunden:", registerForm);
 if (registerForm) {
     registerForm.addEventListener("submit", async function(event) {
         event.preventDefault();
