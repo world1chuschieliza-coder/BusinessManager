@@ -7,7 +7,7 @@ const supabaseClient = supabase.createClient(
 );
 async function produkteLaden() {
     const { data, error } = await supabaseClient
-        .from("Produkte")
+        .from("produkte")
         .select("*");
 
     if (error) {
