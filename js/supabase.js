@@ -5,4 +5,17 @@ const supabaseClient = supabase.createClient(
     SUPABASE_URL,
     SUPABASE_KEY
 );
-console.log("Supabase ist geladen!", supabaseClient);
+async function produkteLaden() {
+    const { data, error } = await supabaseClient
+        .from("produkte")
+        .select("*");
+
+    if (error) {
+        console.error("Fehler:", error);
+        return;
+    }
+
+    console.log("Unsere Produkte:", data);
+}
+
+produkteLaden();
