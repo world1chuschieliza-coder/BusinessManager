@@ -11,7 +11,7 @@ async function produkteLaden() {
         .select("*");
 
     if (error) {
-        console.error("Fehler:", error);
+        console.error("Fehler:", JSON.stringify(error, null, 2));
         return;
     }
 
