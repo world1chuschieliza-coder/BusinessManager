@@ -73,3 +73,59 @@ footer {
     padding: 25px;
     color: #64748b;
 }
+
+/* Anmelde- und Registrierungsseiten */
+
+.auth-container {
+    max-width: 450px;
+    margin: 50px auto;
+}
+
+.auth-container h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.auth-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.auth-container label {
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.auth-container input {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+.auth-container button {
+    margin-top: 15px;
+    padding: 13px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.auth-container button:hover {
+    background-color: #1d4ed8;
+}
+
+.auth-link {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.auth-link a {
+    color: #2563eb;
+    text-decoration: none;
+}
